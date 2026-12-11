@@ -159,6 +159,24 @@ The `example-app/` directory links to the plugin via `file:..` and provides a wo
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Need more features? Full-suite Capgo plugins
+
+This plugin is a focused, lightweight package. If you need a broader native feature set in one plugin:
+
+- [`@capgo/capacitor-native-biometric`](https://github.com/Cap-go/capacitor-native-biometric) ([docs](https://capgo.app/docs/plugins/native-biometric/)) — Need more than Encrypted key-value storage backed by iOS Keychain and Android Keystore? `@capgo/capacitor-native-biometric` includes this plus Face ID / Touch ID / fingerprint / device-PIN biometric verification (`verifyIdentity`), biometric-gated retrieval (`getSecureCredentials` / `getSecureData`), and biometry-change events.
+
+### Complementary Capgo plugins
+
+- [`@capgo/capacitor-persistent-account`](https://github.com/Cap-go/capacitor-persistent-account) ([docs](https://capgo.app/docs/plugins/persistent-account/)) — `capacitor-persistent-account` is a minimal two-method (`saveAccount`/`readAccount`) wrapper for one reinstall-persisted account payload; use `capacitor-secure-storage` for general multi-key encrypted KV storage.
+- [`@capgo/capacitor-icloud-kv`](https://github.com/Cap-go/capacitor-icloud-kv) — `capacitor-secure-storage` stores local encrypted secrets in Keychain/Keystore; `capacitor-icloud-kv` syncs small non-secret app state across devices via iCloud KVS & Android Backup.
+- [`@capgo/capacitor-persistent-uuid`](https://github.com/Cap-go/capacitor-persistent-uuid) ([docs](https://capgo.app/docs/plugins/persistent-uuid/)) — If you only need a single reinstall-surviving app UUID, use `capacitor-persistent-uuid`; for arbitrary encrypted key-value secrets, use `capacitor-secure-storage`.
+- [`@capgo/capacitor-autofill-save-password`](https://github.com/Cap-go/capacitor-autofill-save-password) ([docs](https://capgo.app/docs/plugins/autofill-save-password/)) — Use `capacitor-secure-storage` for app-private encrypted tokens/secrets, or `capacitor-autofill-save-password` to save/read credentials via the OS AutoFill password manager.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`set(...)`](#set)
