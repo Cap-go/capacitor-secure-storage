@@ -157,8 +157,6 @@ await SecureStorage.set({
 
 The `example-app/` directory links to the plugin via `file:..` and provides a working UI to test `set`, `get`, `keys`, `remove`, `clear`, and prefix configuration.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -176,6 +174,8 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 - [`@capgo/capacitor-autofill-save-password`](https://github.com/Cap-go/capacitor-autofill-save-password) ([docs](https://capgo.app/docs/plugins/autofill-save-password/)) — Use `capacitor-secure-storage` for app-private encrypted tokens/secrets, or `capacitor-autofill-save-password` to save/read credentials via the OS AutoFill password manager.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
