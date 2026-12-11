@@ -1,6 +1,6 @@
 {
   "name": "@capgo/capacitor-secure-storage",
-  "version": "9.0.0",
+  "version": "9.0.1",
   "description": "Capacitor plugin for encrypted key-value secure storage using iOS Keychain and Android Keystore.",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
