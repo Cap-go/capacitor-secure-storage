@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="msapplication-tap-highlight" content="no" />
+    <title>@capgo/capacitor-secure-storage</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>@capgo/capacitor-secure-storage</h1>
+      <p class="lead">Encrypted key-value storage using iOS Keychain and Android Keystore.</p>
+
+      <div class="field">
+        <label for="storage-prefix">Key prefix (optional override)</label>
+        <input id="storage-prefix" type="text" placeholder="capgo_secure_storage_" />
+      </div>
+
+      <div class="field">
+        <label for="storage-key">Key</label>
+        <input id="storage-key" type="text" value="auth_token" />
+      </div>
+
+      <div class="field">
+        <label for="storage-value">Value</label>
+        <input id="storage-value" type="text" value="secret-token-123" />
+      </div>
+
+      <div class="actions">
+        <button id="btn-set">Set</button>
+        <button id="btn-get">Get</button>
+        <button id="btn-keys">List Keys</button>
+        <button id="btn-remove" class="secondary">Remove</button>
+        <button id="btn-clear" class="danger">Clear</button>
+      </div>
+
+      <div class="actions">
+        <button id="btn-set-prefix" class="secondary">Set Default Prefix</button>
+        <button id="btn-get-prefix" class="secondary">Get Default Prefix</button>
+        <button id="btn-get-version" class="secondary">Plugin Version</button>
+      </div>
+
+      <pre id="plugin-output">Press a button to run an action.</pre>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
