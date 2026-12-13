@@ -172,7 +172,6 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 - [`@capgo/capacitor-icloud-kv`](https://github.com/Cap-go/capacitor-icloud-kv) — `capacitor-secure-storage` stores local encrypted secrets in Keychain/Keystore; `capacitor-icloud-kv` syncs small non-secret app state across devices via iCloud KVS & Android Backup.
 - [`@capgo/capacitor-persistent-uuid`](https://github.com/Cap-go/capacitor-persistent-uuid) ([docs](https://capgo.app/docs/plugins/persistent-uuid/)) — If you only need a single reinstall-surviving app UUID, use `capacitor-persistent-uuid`; for arbitrary encrypted key-value secrets, use `capacitor-secure-storage`.
 - [`@capgo/capacitor-autofill-save-password`](https://github.com/Cap-go/capacitor-autofill-save-password) ([docs](https://capgo.app/docs/plugins/autofill-save-password/)) — Use `capacitor-secure-storage` for app-private encrypted tokens/secrets, or `capacitor-autofill-save-password` to save/read credentials via the OS AutoFill password manager.
-
 <!-- capgo-related-plugins:end -->
 
 ## API
